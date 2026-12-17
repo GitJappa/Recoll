@@ -25,3 +25,7 @@ Options then:
 2. Boot up in safe mode and open taskmgr or things you couldnt open and check them.
 3. Go to the folder where the apps are that startup after reboot and try to notice if something unusual is there.
 4. Do netstat -ano, get the PID of the app and taskkill /f /im (PID) and it should end
+
+
+Its ~109mb, so i cannot post it here, but i can give you the mediafire link: https://www.mediafire.com/file/7f97flvyhxhz73l/recoll.exe/file
+Source code is also in this repo
